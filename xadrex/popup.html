@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head><body>
+<h1>♞ Dica de Xadrez</h1>
+<div id="status" class="st"></div>
+<button id="bToggle" class="pri">Ligar nesta aba</button>
+<div class="row"><button id="bArea">⌖ Escolher área</button><button id="bNow">↻ Analisar agora</button></div>
+<label>Tempo do Stockfish<select id="time"><option value="700">Rápido (0,7 s)</option><option value="1500" selected>Forte (1,5 s)</option><option value="4000">Máximo (4 s)</option></select></label>
+<label class="chk"><input id="auto" type="checkbox" checked> Automático (analisa sozinho quando o tabuleiro muda)</label>
+<button id="bSave">Salvar</button>
+<p class="hint">Atalhos: Alt+Shift+X liga/desliga · Alt+Shift+A escolhe a área · Alt+Shift+Z analisa agora. Tudo roda no seu computador: sem chave, sem API e sem enviar imagem para lugar nenhum.</p>
+<p class="hint">Para estudo (imagens, diagramas, problemas, treino contra o computador). A extensão não funciona nos principais sites de partidas online.</p>
+<script src="popup.js"></script></body></html>
