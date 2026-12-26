@@ -1,5 +1,0 @@
-:root{color-scheme:dark}body{width:310px;margin:0;padding:12px;background:#262421;color:#ecebe8;font:13px/1.4 system-ui,sans-serif}
-h1{font-size:16px;margin:0 0 8px}button,input,select{font:inherit;color:#ecebe8;background:#312e2b;border:1px solid #4a4642;border-radius:8px;padding:7px 9px}
-button{cursor:pointer}button:hover{border-color:#81b64c}button.pri{width:100%;background:#81b64c;border-color:#81b64c;color:#fff;font-weight:600;margin-bottom:6px}
-.row{display:flex;gap:6px;margin-bottom:8px}.row button{flex:1}label{display:block;margin:8px 0;color:#a09d97;font-size:12px}label input,label select{width:100%;margin-top:3px}
-.chk{display:flex;gap:6px;align-items:center}.chk input{width:auto;margin:0}.st{margin:4px 0 8px;color:#a09d97}.st.warn{color:#ffd166}.hint{color:#a09d97;font-size:11px;margin:8px 0 0}
